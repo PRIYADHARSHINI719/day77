@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="demo">Hello JavaScript</h2>
+
+<button onclick="menu()">Click Me</button>
+
+<script>
+function menu() {
+
+    let choice = prompt(
+        "1.Read Text\n2.Add Numbers\n3.Change CSS\n4.Exit"
+    );
+
+    switch(choice) {
+
+        case "1":
+            alert(document.getElementById("demo").innerText);
+            break;
+
+        case "2":
+            let a = Number(prompt("Enter first number"));
+            let b = Number(prompt("Enter second number"));
+            alert("Total = " + (a + b));
+            break;
+
+        case "3":
+            document.getElementById("demo").style.color = "red";
+            break;
+
+        case "4":
+            alert("Exit");
+            break;
+
+        default:
+            alert("Invalid Choice");
+    }
+}
+</script>
+
+<!-- 2 -->
+
+<h2 id="demo">Welcome to DOM</h2>
+
+<button onclick="menu()">Show Menu</button>
+
+<script>
+function menu() {
+
+    let choice = prompt(
+        "1.Change Color\n2.Increase Font Size\n3.Hide Element\n4.Exit"
+    );
+
+    switch(choice) {
+
+        case "1":
+            document.getElementById("demo").style.color = "blue";
+            break;
+
+        case "2":
+            document.getElementById("demo").style.fontSize = "40px";
+            break;
+
+        case "3":
+            document.getElementById("demo").style.display = "none";
+            break;
+
+        case "4":
+            alert("Exit");
+            break;
+
+        default:
+            alert("Invalid Choice");
+    }
+}
+</script>
+
+</body>
+</html>
